@@ -13,3 +13,7 @@ A personal practice repository for learning Git and GitHub workflows.
 1. Create a branch from `main`.
 2. Commit with a clear message.
 3. Open a pull request and merge it with a merge commit.
+
+## Notes
+
+- [Undoing commits](notes/undoing-commits.md)
