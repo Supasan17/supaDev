@@ -17,3 +17,4 @@ A personal practice repository for learning Git and GitHub workflows.
 ## Notes
 
 - [Undoing commits](notes/undoing-commits.md)
+- [Stashing changes](notes/stash.md)
