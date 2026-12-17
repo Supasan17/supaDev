@@ -18,3 +18,4 @@ A personal practice repository for learning Git and GitHub workflows.
 
 - [Undoing commits](notes/undoing-commits.md)
 - [Stashing changes](notes/stash.md)
+- [Resolving merge conflicts](notes/merge-conflicts.md)
