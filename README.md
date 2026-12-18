@@ -20,3 +20,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Stashing changes](notes/stash.md)
 - [Resolving merge conflicts](notes/merge-conflicts.md)
 - [Finding the commit that broke something](notes/bisect.md)
+- [Copying a commit with cherry-pick](notes/cherry-pick.md)
