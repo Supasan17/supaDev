@@ -22,3 +22,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Finding the commit that broke something](notes/bisect.md)
 - [Copying a commit with cherry-pick](notes/cherry-pick.md)
 - [Finding lost work with reflog](notes/reflog.md)
+- [Ignoring files with .gitignore](notes/gitignore.md)
