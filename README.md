@@ -24,3 +24,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Finding lost work with reflog](notes/reflog.md)
 - [Ignoring files with .gitignore](notes/gitignore.md)
 - [Working on two branches with worktrees](notes/worktrees.md)
+- [Choosing between rebase and merge](notes/rebase-vs-merge.md)
