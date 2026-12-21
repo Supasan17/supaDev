@@ -26,3 +26,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Working on two branches with worktrees](notes/worktrees.md)
 - [Choosing between rebase and merge](notes/rebase-vs-merge.md)
 - [Marking releases with tags](notes/tags.md)
+- [Searching history](notes/searching-history.md)
