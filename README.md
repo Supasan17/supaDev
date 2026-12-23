@@ -28,3 +28,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Marking releases with tags](notes/tags.md)
 - [Searching history](notes/searching-history.md)
 - [Fetching and pulling](notes/fetch-and-pull.md)
+- [Staging part of a file](notes/partial-staging.md)
