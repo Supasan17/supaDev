@@ -29,3 +29,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Searching history](notes/searching-history.md)
 - [Fetching and pulling](notes/fetch-and-pull.md)
 - [Staging part of a file](notes/partial-staging.md)
+- [Cleaning up a branch with fixup commits](notes/fixup-commits.md)
