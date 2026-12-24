@@ -31,3 +31,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Staging part of a file](notes/partial-staging.md)
 - [Cleaning up a branch with fixup commits](notes/fixup-commits.md)
 - [Comparing changes with git diff](notes/comparing-changes.md)
+- [Cleaning up merged branches](notes/cleaning-up-branches.md)
