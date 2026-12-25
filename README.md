@@ -32,3 +32,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Cleaning up a branch with fixup commits](notes/fixup-commits.md)
 - [Comparing changes with git diff](notes/comparing-changes.md)
 - [Cleaning up merged branches](notes/cleaning-up-branches.md)
+- [Discarding local changes](notes/discarding-changes.md)
