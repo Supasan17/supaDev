@@ -35,3 +35,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Discarding local changes](notes/discarding-changes.md)
 - [Saving typing with aliases](notes/aliases.md)
 - [Renaming and moving files](notes/renaming-files.md)
+- [Working with remotes and forks](notes/remotes-and-forks.md)
