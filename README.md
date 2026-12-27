@@ -36,3 +36,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Saving typing with aliases](notes/aliases.md)
 - [Renaming and moving files](notes/renaming-files.md)
 - [Working with remotes and forks](notes/remotes-and-forks.md)
+- [Trying out a pull request locally](notes/checking-out-prs.md)
