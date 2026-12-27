@@ -37,3 +37,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Renaming and moving files](notes/renaming-files.md)
 - [Working with remotes and forks](notes/remotes-and-forks.md)
 - [Trying out a pull request locally](notes/checking-out-prs.md)
+- [Adding trailers to commit messages](notes/commit-trailers.md)
