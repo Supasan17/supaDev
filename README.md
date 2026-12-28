@@ -39,3 +39,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Trying out a pull request locally](notes/checking-out-prs.md)
 - [Adding trailers to commit messages](notes/commit-trailers.md)
 - [Cloning only recent history with --depth](notes/shallow-clones.md)
+- [Keeping line endings consistent](notes/line-endings.md)
