@@ -38,3 +38,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Working with remotes and forks](notes/remotes-and-forks.md)
 - [Trying out a pull request locally](notes/checking-out-prs.md)
 - [Adding trailers to commit messages](notes/commit-trailers.md)
+- [Cloning only recent history with --depth](notes/shallow-clones.md)
