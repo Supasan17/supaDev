@@ -40,3 +40,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Adding trailers to commit messages](notes/commit-trailers.md)
 - [Cloning only recent history with --depth](notes/shallow-clones.md)
 - [Keeping line endings consistent](notes/line-endings.md)
+- [Including another repository with submodules](notes/submodules.md)
