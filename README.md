@@ -41,3 +41,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Cloning only recent history with --depth](notes/shallow-clones.md)
 - [Keeping line endings consistent](notes/line-endings.md)
 - [Including another repository with submodules](notes/submodules.md)
+- [Checking out only some folders with sparse-checkout](notes/sparse-checkout.md)
