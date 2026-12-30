@@ -43,3 +43,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Including another repository with submodules](notes/submodules.md)
 - [Checking out only some folders with sparse-checkout](notes/sparse-checkout.md)
 - [Moving a repository without a network using git bundle](notes/bundles.md)
+- [Exporting a snapshot with git archive](notes/archive.md)
