@@ -42,3 +42,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Keeping line endings consistent](notes/line-endings.md)
 - [Including another repository with submodules](notes/submodules.md)
 - [Checking out only some folders with sparse-checkout](notes/sparse-checkout.md)
+- [Moving a repository without a network using git bundle](notes/bundles.md)
