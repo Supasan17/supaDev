@@ -45,3 +45,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Moving a repository without a network using git bundle](notes/bundles.md)
 - [Exporting a snapshot with git archive](notes/archive.md)
 - [Reusing conflict fixes with rerere](notes/rerere.md)
+- [Comparing two versions of a branch with range-diff](notes/range-diff.md)
