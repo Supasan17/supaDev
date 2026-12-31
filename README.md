@@ -44,3 +44,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Checking out only some folders with sparse-checkout](notes/sparse-checkout.md)
 - [Moving a repository without a network using git bundle](notes/bundles.md)
 - [Exporting a snapshot with git archive](notes/archive.md)
+- [Reusing conflict fixes with rerere](notes/rerere.md)
