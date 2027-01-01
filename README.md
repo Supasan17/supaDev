@@ -46,3 +46,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Exporting a snapshot with git archive](notes/archive.md)
 - [Reusing conflict fixes with rerere](notes/rerere.md)
 - [Comparing two versions of a branch with range-diff](notes/range-diff.md)
+- [Checking commits with Git hooks](notes/hooks.md)
