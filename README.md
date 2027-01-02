@@ -49,3 +49,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Checking commits with Git hooks](notes/hooks.md)
 - [Summarising who did what with git shortlog](notes/shortlog.md)
 - [Adding information to commits with git notes](notes/notes.md)
+- [Using a different identity per folder with includeIf](notes/conditional-config.md)
