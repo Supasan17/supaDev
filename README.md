@@ -48,3 +48,4 @@ A personal practice repository for learning Git and GitHub workflows.
 - [Comparing two versions of a branch with range-diff](notes/range-diff.md)
 - [Checking commits with Git hooks](notes/hooks.md)
 - [Summarising who did what with git shortlog](notes/shortlog.md)
+- [Adding information to commits with git notes](notes/notes.md)
